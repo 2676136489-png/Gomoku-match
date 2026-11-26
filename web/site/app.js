@@ -761,8 +761,8 @@ function buildChrome(user, active) {
         el('span', { class: 'brand-logo' }, el('img', { src: 'assets/logo.svg', alt: '', width: '40', height: '40' })),
         el('span', { class: 'brand-text' }, el('b', {}, 'Gomoku Match')),
       ),
-      nav,
     ),
+    nav,
     meta,
     burger,
   )

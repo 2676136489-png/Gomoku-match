@@ -206,6 +206,10 @@ function render() {
       state.training ? el('button', { class: 'btn', type: 'button', onclick: stopTrain }, '中止') : null,
       trained && !state.training ? el('button', { class: 'btn', type: 'button', onclick: resetModel }, '还原手写') : null),
     stageNode,
+    trained && !state.result
+      ? el('p', { class: 'panel-note', style: 'margin-top:6px' },
+        '当前权重预训练自国际连珠赛事棋谱，tools/import_renju.py 可复现')
+      : null,
     node.curveSlot,
     node.doneSlot)
 

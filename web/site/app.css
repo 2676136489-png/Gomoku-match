@@ -247,6 +247,8 @@ button {
 }
 
 .topbar-left {
+  /* 左右两侧等宽，导航夹在中间自然居中（导航已拆成独立元素） */
+  flex: 1 1 0;
   display: flex;
   align-items: center;
   gap: 22px;
@@ -344,10 +346,13 @@ button {
 }
 
 .topbar-meta {
+  /* 与左侧等宽，内容靠右；宽度被挤压时才允许缩 */
+  flex: 1 1 0;
+  min-width: 0;
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   gap: 8px;
-  flex: none;
 }
 
 /* --------------------------------------------------------------- pill */
